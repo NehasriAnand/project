@@ -1,0 +1,121 @@
+OrderID,Date,Product,Category,Region,UnitsSold,UnitPrice,Discount,PaymentMethod,CustomerSegment
+ORD-1001,2023-01-05,Laptop,Electronics,North,2,850.00,0.05,Credit Card,Corporate
+ORD-1002,2023-01-08,Wireless Headphones,Electronics,West,5,65.00,0.00,UPI,Consumer
+ORD-1003,2023-01-12,Ergonomic Chair,Furniture,South,3,180.00,0.10,Debit Card,Small Business
+ORD-1004,2023-01-15,Running Shoes,Clothing,East,4,85.00,0.15,Credit Card,Consumer
+ORD-1005,2023-01-18,Smartphone,Electronics,North,3,650.00,0.00,UPI,Consumer
+ORD-1006,2023-01-22,Coffee Maker,Home Appliances,West,2,120.00,0.05,Net Banking,Corporate
+ORD-1007,2023-01-25,Casual Shirt,Clothing,South,6,35.00,0.00,Cash on Delivery,Consumer
+ORD-1008,2023-01-28,Desk Lamp,Accessories,East,8,25.00,0.00,UPI,Small Business
+ORD-1009,2023-02-02,Smartwatch,Electronics,North,4,220.00,0.10,Credit Card,Consumer
+ORD-1010,2023-02-05,Tablet,Electronics,West,2,400.00,0.05,Debit Card,Corporate
+ORD-1011,2023-02-09,Office Desk,Furniture,South,2,320.00,0.15,Net Banking,Corporate
+ORD-1012,2023-02-14,Backpack,Accessories,East,5,45.00,0.00,UPI,Consumer
+ORD-1013,2023-02-18,Air Purifier,Home Appliances,North,1,280.00,0.00,Credit Card,Small Business
+ORD-1014,2023-02-21,Blender,Home Appliances,West,4,75.00,0.10,Cash on Delivery,Consumer
+ORD-1015,2023-02-25,Laptop,Electronics,South,1,900.00,0.00,Credit Card,Corporate
+ORD-1016,2023-03-01,Smartphone,Electronics,East,4,620.00,0.05,UPI,Consumer
+ORD-1017,2023-03-05,Running Shoes,Clothing,North,3,90.00,0.00,Debit Card,Consumer
+ORD-1018,2023-03-10,Wireless Headphones,Electronics,West,6,70.00,0.10,UPI,Consumer
+ORD-1019,2023-03-14,Casual Shirt,Clothing,South,8,30.00,0.00,Cash on Delivery,Consumer
+ORD-1020,2023-03-18,Ergonomic Chair,Furniture,East,2,190.00,0.05,Credit Card,Corporate
+ORD-1021,2023-03-22,Coffee Maker,Home Appliances,North,3,115.00,0.00,Net Banking,Small Business
+ORD-1022,2023-03-27,Smartwatch,Electronics,West,5,210.00,0.15,Credit Card,Consumer
+ORD-1023,2023-04-02,Laptop,Electronics,East,3,880.00,0.05,Credit Card,Corporate
+ORD-1024,2023-04-06,Tablet,Electronics,South,4,390.00,0.10,UPI,Consumer
+ORD-1025,2023-04-11,Office Desk,Furniture,North,1,340.00,0.00,Debit Card,Small Business
+ORD-1026,2023-04-15,Backpack,Accessories,West,7,40.00,0.00,UPI,Consumer
+ORD-1027,2023-04-19,Air Purifier,Home Appliances,South,2,270.00,0.05,Credit Card,Consumer
+ORD-1028,2023-04-24,Desk Lamp,Accessories,East,10,22.00,0.00,Cash on Delivery,Consumer
+ORD-1029,2023-04-28,Smartphone,Electronics,North,2,680.00,0.00,UPI,Corporate
+ORD-1030,2023-05-03,Running Shoes,Clothing,West,5,85.00,0.10,Credit Card,Consumer
+ORD-1031,2023-05-07,Blender,Home Appliances,South,3,80.00,0.00,Debit Card,Small Business
+ORD-1032,2023-05-12,Wireless Headphones,Electronics,East,8,65.00,0.05,UPI,Consumer
+ORD-1033,2023-05-16,Ergonomic Chair,Furniture,North,4,185.00,0.10,Net Banking,Corporate
+ORD-1034,2023-05-21,Casual Shirt,Clothing,West,7,32.00,0.00,UPI,Consumer
+ORD-1035,2023-05-26,Smartwatch,Electronics,South,3,230.00,0.05,Credit Card,Consumer
+ORD-1036,2023-05-30,Coffee Maker,Home Appliances,East,2,130.00,0.00,Cash on Delivery,Small Business
+ORD-1037,2023-06-03,Laptop,Electronics,West,2,920.00,0.10,Credit Card,Corporate
+ORD-1038,2023-06-07,Smartphone,Electronics,North,5,640.00,0.05,UPI,Consumer
+ORD-1039,2023-06-12,Tablet,Electronics,East,3,410.00,0.00,Debit Card,Corporate
+ORD-1040,2023-06-16,Air Purifier,Home Appliances,West,3,290.00,0.15,Credit Card,Small Business
+ORD-1041,2023-06-20,Backpack,Accessories,South,6,48.00,0.00,UPI,Consumer
+ORD-1042,2023-06-24,Office Desk,Furniture,East,2,350.00,0.05,Net Banking,Corporate
+ORD-1043,2023-06-28,Running Shoes,Clothing,North,6,92.00,0.10,Credit Card,Consumer
+ORD-1044,2023-07-02,Wireless Headphones,Electronics,South,9,68.00,0.00,UPI,Consumer
+ORD-1045,2023-07-06,Desk Lamp,Accessories,West,12,24.00,0.05,Cash on Delivery,Small Business
+ORD-1046,2023-07-10,Blender,Home Appliances,North,4,85.00,0.00,Debit Card,Consumer
+ORD-1047,2023-07-15,Ergonomic Chair,Furniture,South,3,195.00,0.10,Credit Card,Corporate
+ORD-1048,2023-07-19,Smartwatch,Electronics,East,4,225.00,0.05,UPI,Consumer
+ORD-1049,2023-07-23,Casual Shirt,Clothing,North,10,30.00,0.00,UPI,Consumer
+ORD-1050,2023-07-28,Coffee Maker,Home Appliances,West,3,125.00,0.10,Net Banking,Small Business
+ORD-1051,2023-08-02,Laptop,Electronics,North,3,950.00,0.05,Credit Card,Corporate
+ORD-1052,2023-08-06,Smartphone,Electronics,South,4,660.00,0.00,UPI,Consumer
+ORD-1053,2023-08-11,Tablet,Electronics,North,2,420.00,0.10,Debit Card,Small Business
+ORD-1054,2023-08-15,Running Shoes,Clothing,East,7,88.00,0.05,Credit Card,Consumer
+ORD-1055,2023-08-19,Air Purifier,Home Appliances,East,2,300.00,0.00,Net Banking,Corporate
+ORD-1056,2023-08-24,Office Desk,Furniture,West,3,330.00,0.15,Credit Card,Corporate
+ORD-1057,2023-08-28,Wireless Headphones,Electronics,North,7,72.00,0.00,UPI,Consumer
+ORD-1058,2023-09-02,Casual Shirt,Clothing,East,8,34.00,0.05,Cash on Delivery,Consumer
+ORD-1059,2023-09-06,Smartwatch,Electronics,West,6,215.00,0.10,UPI,Consumer
+ORD-1060,2023-09-11,Backpack,Accessories,North,9,44.00,0.00,UPI,Small Business
+ORD-1061,2023-09-15,Desk Lamp,Accessories,South,11,26.00,0.00,Debit Card,Consumer
+ORD-1062,2023-09-20,Ergonomic Chair,Furniture,West,4,188.00,0.05,Credit Card,Corporate
+ORD-1063,2023-09-24,Blender,Home Appliances,East,5,78.00,0.10,UPI,Consumer
+ORD-1064,2023-09-28,Coffee Maker,Home Appliances,South,4,122.00,0.00,Net Banking,Consumer
+ORD-1065,2023-10-03,Laptop,Electronics,East,4,910.00,0.10,Credit Card,Corporate
+ORD-1066,2023-10-07,Smartphone,Electronics,West,6,670.00,0.05,UPI,Consumer
+ORD-1067,2023-10-12,Running Shoes,Clothing,South,8,95.00,0.15,Debit Card,Consumer
+ORD-1068,2023-10-16,Tablet,Electronics,North,4,430.00,0.00,Credit Card,Corporate
+ORD-1069,2023-10-20,Wireless Headphones,Electronics,East,12,65.00,0.10,UPI,Consumer
+ORD-1070,2023-10-25,Air Purifier,Home Appliances,North,4,310.00,0.05,Net Banking,Small Business
+ORD-1071,2023-10-29,Casual Shirt,Clothing,West,12,28.00,0.00,Cash on Delivery,Consumer
+ORD-1072,2023-11-03,Smartwatch,Electronics,North,8,240.00,0.15,Credit Card,Consumer
+ORD-1073,2023-11-07,Laptop,Electronics,South,5,960.00,0.10,Credit Card,Corporate
+ORD-1074,2023-11-12,Office Desk,Furniture,East,4,360.00,0.10,Debit Card,Corporate
+ORD-1075,2023-11-16,Smartphone,Electronics,East,7,690.00,0.05,UPI,Consumer
+ORD-1076,2023-11-20,Ergonomic Chair,Furniture,North,6,200.00,0.15,Net Banking,Corporate
+ORD-1077,2023-11-24,Backpack,Accessories,West,14,42.00,0.10,UPI,Consumer
+ORD-1078,2023-11-27,Blender,Home Appliances,South,6,82.00,0.05,Debit Card,Small Business
+ORD-1079,2023-11-29,Coffee Maker,Home Appliances,North,5,135.00,0.10,Credit Card,Corporate
+ORD-1080,2023-12-02,Laptop,Electronics,North,6,980.00,0.15,Credit Card,Corporate
+ORD-1081,2023-12-05,Smartphone,Electronics,South,8,710.00,0.10,UPI,Consumer
+ORD-1082,2023-12-09,Smartwatch,Electronics,West,10,250.00,0.15,Credit Card,Consumer
+ORD-1083,2023-12-13,Wireless Headphones,Electronics,North,15,75.00,0.10,UPI,Consumer
+ORD-1084,2023-12-16,Running Shoes,Clothing,East,11,98.00,0.20,Debit Card,Consumer
+ORD-1085,2023-12-19,Air Purifier,Home Appliances,West,5,320.00,0.10,Net Banking,Small Business
+ORD-1086,2023-12-22,Tablet,Electronics,South,6,440.00,0.15,UPI,Consumer
+ORD-1087,2023-12-24,Office Desk,Furniture,North,4,370.00,0.10,Credit Card,Corporate
+ORD-1088,2023-12-26,Ergonomic Chair,Furniture,East,5,210.00,0.15,Debit Card,Small Business
+ORD-1089,2023-12-28,Casual Shirt,Clothing,South,15,35.00,0.10,UPI,Consumer
+ORD-1090,2023-12-30,Desk Lamp,Accessories,North,16,28.00,0.05,Cash on Delivery,Consumer
+ORD-1091,2023-01-10,Tablet,Electronics,North,3,410.00,0.00,Debit Card,Consumer
+ORD-1092,2023-02-12,Casual Shirt,Clothing,North,5,32.00,0.00,UPI,Consumer
+ORD-1093,2023-03-15,Blender,Home Appliances,North,3,79.00,0.05,Cash on Delivery,Small Business
+ORD-1094,2023-04-18,Smartphone,Electronics,West,4,650.00,0.00,UPI,Consumer
+ORD-1095,2023-05-22,Desk Lamp,Accessories,South,7,25.00,0.00,Debit Card,Consumer
+ORD-1096,2023-06-25,Coffee Maker,Home Appliances,South,3,125.00,0.05,Net Banking,Corporate
+ORD-1097,2023-07-29,Laptop,Electronics,East,2,890.00,0.00,Credit Card,Corporate
+ORD-1098,2023-08-30,Ergonomic Chair,Furniture,East,3,195.00,0.10,Credit Card,Small Business
+ORD-1099,2023-09-18,Running Shoes,Clothing,North,4,90.00,0.00,UPI,Consumer
+ORD-1100,2023-10-22,Backpack,Accessories,South,8,45.00,0.05,Debit Card,Consumer
+ORD-1101,2023-11-15,Air Purifier,Home Appliances,East,3,295.00,0.10,Net Banking,Corporate
+ORD-1102,2023-12-18,Office Desk,Furniture,West,3,350.00,0.05,Credit Card,Corporate
+ORD-1103,2023-01-20,Smartwatch,Electronics,East,2,210.00,0.00,UPI,Consumer
+ORD-1104,2023-02-22,Wireless Headphones,Electronics,South,4,68.00,0.05,Debit Card,Consumer
+ORD-1105,2023-03-25,Running Shoes,Clothing,West,3,88.00,0.00,UPI,Consumer
+ORD-1106,2023-04-27,Laptop,Electronics,North,2,870.00,0.05,Credit Card,Small Business
+ORD-1107,2023-05-29,Air Purifier,Home Appliances,North,1,285.00,0.00,Net Banking,Corporate
+ORD-1108,2023-06-30,Smartphone,Electronics,East,3,630.00,0.00,UPI,Consumer
+ORD-1109,2023-07-31,Desk Lamp,Accessories,North,9,24.00,0.00,Cash on Delivery,Consumer
+ORD-1110,2023-08-25,Office Desk,Furniture,South,2,325.00,0.05,Credit Card,Corporate
+ORD-1111,2023-09-29,Coffee Maker,Home Appliances,West,2,118.00,0.00,Net Banking,Small Business
+ORD-1112,2023-10-30,Tablet,Electronics,East,3,415.00,0.05,Debit Card,Consumer
+ORD-1113,2023-11-28,Casual Shirt,Clothing,East,9,30.00,0.00,UPI,Consumer
+ORD-1114,2023-12-29,Blender,Home Appliances,North,5,84.00,0.10,Debit Card,Consumer
+ORD-1115,2023-11-18,Smartwatch,Electronics,South,6,245.00,0.10,Credit Card,Consumer
+ORD-1116,2023-12-10,Laptop,Electronics,West,4,970.00,0.10,Credit Card,Corporate
+ORD-1117,2023-12-15,Smartphone,Electronics,North,7,720.00,0.10,UPI,Consumer
+ORD-1118,2023-11-25,Wireless Headphones,Electronics,West,10,70.00,0.05,UPI,Consumer
+ORD-1119,2023-12-20,Ergonomic Chair,Furniture,North,5,205.00,0.10,Net Banking,Corporate
+ORD-1120,2023-10-18,Running Shoes,Clothing,North,6,92.00,0.10,Debit Card,Consumer
